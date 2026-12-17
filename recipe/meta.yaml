@@ -3,7 +3,7 @@
 
 package:
   name: r-shinybusy
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 77c795d5006200982d39fb81b55b59d479e60e0efb3ab1b8c2654582b099e251
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
